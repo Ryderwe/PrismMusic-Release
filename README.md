@@ -1,5 +1,7 @@
 <div align="center">
 
+[简体中文](README.md) · [English](README_EN.md)
+
 # 棱镜音乐 · PrismMusic
 
 一款面向 Android 的本地与私有音乐库播放器。
@@ -8,7 +10,8 @@
 
 [![Latest Release](https://img.shields.io/github/v/release/Ryderwe/PrismMusic-Release?display_name=tag&style=for-the-badge&color=5B78FF)](https://github.com/Ryderwe/PrismMusic-Release/releases/latest)
 [![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Ryderwe/PrismMusic-Release/releases/latest)
-[![APK Downloads](https://img.shields.io/github/downloads/Ryderwe/PrismMusic-Release/total?style=for-the-badge&color=F08AA8)](https://github.com/Ryderwe/PrismMusic-Release/releases)
+[![Total Release Downloads](https://img.shields.io/github/downloads/Ryderwe/PrismMusic-Release/total?style=for-the-badge&color=F08AA8&label=Total%20Release%20Downloads)](https://github.com/Ryderwe/PrismMusic-Release/releases)
+![Repository Views](https://visitor-badge.laobi.icu/badge?page_id=Ryderwe.PrismMusic-Release&left_text=Repository%20Views&left_color=%235B78FF&right_color=%23F08AA8)
 
 ### [下载最新版本 APK](https://github.com/Ryderwe/PrismMusic-Release/releases/latest)
 
@@ -84,64 +87,53 @@
 
 ## 界面预览
 
-### 音乐库与内容浏览
+### 音乐库与私有音乐源
 
 <table>
   <tr>
-    <td align="center"><img src="assets/screenshots/01-home.jpg" width="340" alt="棱镜音乐首页"><br><sub>首页 · 常用入口与曲库概览</sub></td>
-    <td align="center"><img src="assets/screenshots/02-search.jpg" width="340" alt="搜索界面"><br><sub>搜索 · 快速找到歌曲、专辑与艺术家</sub></td>
+    <td width="33%" align="center"><img src="assets/screenshots/01-home.jpg" width="230" alt="棱镜音乐首页"><br><sub>首页 · 常用入口与曲库概览</sub></td>
+    <td width="33%" align="center"><img src="assets/screenshots/02-search.jpg" width="230" alt="搜索界面"><br><sub>搜索 · 快速查找内容</sub></td>
+    <td width="33%" align="center"><img src="assets/screenshots/03-song-library.jpg" width="230" alt="歌曲主页"><br><sub>歌曲 · 管理本地音乐</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/screenshots/03-song-library.jpg" width="340" alt="歌曲主页"><br><sub>歌曲 · 管理本地音乐</sub></td>
-    <td align="center"><img src="assets/screenshots/04-albums.jpg" width="340" alt="专辑界面"><br><sub>专辑 · 网格化浏览唱片</sub></td>
+    <td width="33%" align="center"><img src="assets/screenshots/04-albums.jpg" width="230" alt="专辑界面"><br><sub>专辑 · 网格化浏览唱片</sub></td>
+    <td width="33%" align="center"><img src="assets/screenshots/05-album-detail.jpg" width="230" alt="专辑详情"><br><sub>专辑详情 · 信息与曲目</sub></td>
+    <td width="33%" align="center"><img src="assets/screenshots/06-artists.jpg" width="230" alt="艺术家界面"><br><sub>艺术家 · 按创作者整理</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/screenshots/05-album-detail.jpg" width="340" alt="专辑详情"><br><sub>专辑详情 · 封面、信息与曲目列表</sub></td>
-    <td align="center"><img src="assets/screenshots/06-artists.jpg" width="340" alt="艺术家界面"><br><sub>艺术家 · 按创作者整理音乐</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/screenshots/07-playlists.jpg" width="340" alt="歌单界面"><br><sub>歌单 · 建立自己的播放集合</sub></td>
-    <td align="center"><img src="assets/screenshots/08-history.jpg" width="340" alt="历史播放"><br><sub>历史播放 · 找回最近听过的歌曲</sub></td>
+    <td width="33%" align="center"><img src="assets/screenshots/07-playlists.jpg" width="230" alt="歌单界面"><br><sub>歌单 · 自定义播放集合</sub></td>
+    <td width="33%" align="center"><img src="assets/screenshots/08-history.jpg" width="230" alt="历史播放"><br><sub>历史播放 · 找回听过的歌曲</sub></td>
+    <td width="33%" align="center"><img src="assets/screenshots/09-music-sources.jpg" width="230" alt="多种私有音乐源支持"><br><sub>WebDAV、Jellyfin、Emby、Navidrome、SMB</sub></td>
   </tr>
 </table>
 
-### 私有音乐源
-
-<p align="center">
-  <img src="assets/screenshots/09-music-sources.jpg" width="360" alt="多种私有音乐源支持"><br>
-  <sub>WebDAV、Jellyfin、Emby、Navidrome 与 SMB</sub>
-</p>
-
-### 播放界面与歌词
+### 播放、歌词与可视化
 
 <table>
   <tr>
-    <td align="center"><img src="assets/screenshots/10-classic-player.jpg" width="340" alt="经典播放界面"><br><sub>经典播放界面</sub></td>
-    <td align="center"><img src="assets/screenshots/11-classic-lyrics.jpg" width="340" alt="经典歌词页"><br><sub>经典界面歌词页</sub></td>
+    <td width="33%" align="center"><img src="assets/screenshots/10-classic-player.jpg" width="230" alt="经典播放界面"><br><sub>经典播放界面</sub></td>
+    <td width="33%" align="center"><img src="assets/screenshots/11-classic-lyrics.jpg" width="230" alt="经典歌词页"><br><sub>经典界面歌词页</sub></td>
+    <td width="33%" align="center"><img src="assets/screenshots/12-gramophone-player.jpg" width="230" alt="留声机播放界面"><br><sub>留声机播放界面</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/screenshots/12-gramophone-player.jpg" width="340" alt="留声机播放界面"><br><sub>留声机播放界面</sub></td>
-    <td align="center"><img src="assets/screenshots/13-apple-music-player.jpg" width="340" alt="Apple Music 风格播放界面"><br><sub>Apple Music 风格播放界面</sub></td>
+    <td width="33%" align="center"><img src="assets/screenshots/13-apple-music-player.jpg" width="230" alt="Apple Music 风格播放界面"><br><sub>Apple Music 风格</sub></td>
+    <td width="33%" align="center"><img src="assets/screenshots/14-wave-core-player.jpg" width="230" alt="声波核播放界面"><br><sub>声波核播放界面</sub></td>
+    <td width="33%" align="center"><img src="assets/screenshots/15-immersive-player.jpg" width="230" alt="封面沉浸播放界面"><br><sub>封面沉浸播放界面</sub></td>
   </tr>
   <tr>
-    <td align="center"><img src="assets/screenshots/14-wave-core-player.jpg" width="340" alt="声波核播放界面"><br><sub>声波核播放界面</sub></td>
-    <td align="center"><img src="assets/screenshots/15-immersive-player.jpg" width="340" alt="封面沉浸播放界面"><br><sub>封面沉浸播放界面</sub></td>
-  </tr>
-  <tr>
-    <td align="center"><img src="assets/screenshots/16-lyrics-detail.jpg" width="340" alt="歌词详情"><br><sub>歌词详情 · 翻译与逐字高亮</sub></td>
-    <td align="center"><img src="assets/screenshots/17-playback-queue.jpg" width="340" alt="播放队列"><br><sub>播放队列 · 定位、排序与移除</sub></td>
+    <td width="33%" align="center"><img src="assets/screenshots/16-lyrics-detail.jpg" width="230" alt="歌词详情"><br><sub>歌词 · 翻译与逐字高亮</sub></td>
+    <td width="33%" align="center"><img src="assets/screenshots/17-playback-queue.jpg" width="230" alt="播放队列"><br><sub>播放队列 · 排序与移除</sub></td>
+    <td width="33%" align="center"><img src="assets/screenshots/18-visualizer-settings.jpg" width="230" alt="进度条和可视化设置"><br><sub>进度条与音频可视化</sub></td>
   </tr>
 </table>
 
-### 可视化、统计与设置
+### 统计与设置
 
 <table>
   <tr>
-    <td align="center"><img src="assets/screenshots/18-visualizer-settings.jpg" width="340" alt="进度条和可视化设置"><br><sub>进度条与音频可视化设置</sub></td>
-    <td align="center"><img src="assets/screenshots/19-listening-stats.jpg" width="340" alt="听歌统计"><br><sub>听歌统计 · 热力图与排行</sub></td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center"><img src="assets/screenshots/20-settings.jpg" width="360" alt="设置中心"><br><sub>设置中心 · 曲库、播放、歌词、界面与外观</sub></td>
+    <td width="33%" align="center"><img src="assets/screenshots/19-listening-stats.jpg" width="230" alt="听歌统计"><br><sub>听歌统计 · 热力图与排行</sub></td>
+    <td width="33%" align="center"><img src="assets/screenshots/20-settings.jpg" width="230" alt="设置中心"><br><sub>设置中心 · 集中管理功能</sub></td>
+    <td width="33%" align="center"></td>
   </tr>
 </table>
 
