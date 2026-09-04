@@ -40,6 +40,7 @@
 ### 私有音乐源
 
 - 支持 WebDAV，可连接坚果云、Nextcloud、Alist 等兼容服务。
+- 支持百度网盘直连。
 - 支持 Jellyfin、Emby、Navidrome（Subsonic / OpenSubsonic）音乐服务器。
 - 支持 SMB 局域网文件共享。
 - 远程歌曲支持浏览、搜索和播放；WebDAV 还支持文件夹收藏、歌曲收藏与独立歌单。
