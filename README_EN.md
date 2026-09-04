@@ -40,6 +40,7 @@ The app focuses on more than basic playback. Multiple player layouts, immersive 
 ### Private Music Sources
 
 - Connect to WebDAV services such as Nutstore, Nextcloud, and Alist.
+- Connect to BaiduNetDisk.
 - Connect to Jellyfin and Emby media servers, plus Navidrome through its Subsonic/OpenSubsonic-compatible API.
 - Browse music over SMB shares on your local network.
 - Browse, search, and play remote tracks. WebDAV also supports favorite folders, favorite tracks, and separate playlists.
